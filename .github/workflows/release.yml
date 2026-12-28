@@ -27,7 +27,7 @@ jobs:
               run: npm run lint
 
             - name: Start databases
-              uses: hoverkraft-tech/compose-action@v3.2.4
+              uses: hoverkraft-tech/compose-action@v3.2.5
 
             - name: Wait for databases to be available
               run: sleep 10
