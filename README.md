@@ -135,6 +135,7 @@ postgrator drop-schema [--config=<config>]
 
 ```
   --to version                          Version number of the file to migrate to or 'max'. Default: 'max'
+  --dry-run                             Preview pending migrations without modifying the database.
   -r, --driver pg|mysql|mssql|sqlite3   Database driver. Default: 'pg'.
   -h, --host hostname                   Host.
   -o, --port port                       Port.

@@ -3,7 +3,7 @@
 import { argv } from "node:process";
 import { run } from "./lib/postgrator-cli.js";
 
-await run(argv).catch((e) => {
+await run(argv, { setExitCode: true }).catch((e) => {
     console.log(`Error: ${e.message}`);
-    return Promise.reject(e);
+    process.exitCode = 1;
 });
